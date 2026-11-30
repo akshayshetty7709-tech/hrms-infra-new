@@ -1,0 +1,709 @@
+[Nest] 1  - 11/30/2026, 8:35:32 AM     LOG [NestFactory] Starting Nest application...
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +1417ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [InstanceLoader] PassportModule dependencies initialized +1ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [InstanceLoader] RedisModule dependencies initialized +0ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [InstanceLoader] ConfigHostModule dependencies initialized +2ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [InstanceLoader] JwtModule dependencies initialized +2ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [InstanceLoader] RedisCoreModule dependencies initialized +1ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [InstanceLoader] AppModule dependencies initialized +7ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [InstanceLoader] ConfigModule dependencies initialized +0ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [InstanceLoader] RedisClientModule dependencies initialized +3ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [InstanceLoader] TypeOrmCoreModule dependencies initialized +423ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +3ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +2ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +1ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [InstanceLoader] CommonModule dependencies initialized +4ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [InstanceLoader] AuthModule dependencies initialized +11ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [InstanceLoader] SubscriptionModule dependencies initialized +9ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [InstanceLoader] TenantUserModule dependencies initialized +1ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [InstanceLoader] PlatformUserModule dependencies initialized +3ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [RoutesResolver] AppController {/}: +188ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [RouterExplorer] Mapped {/, GET} route +32ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [RoutesResolver] AuthController {/platform/user}: +4ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [RouterExplorer] Mapped {/platform/user/login, POST} route +7ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [RouterExplorer] Mapped {/platform/user/signup, POST} route +11ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [RouterExplorer] Mapped {/platform/user/forgot-password, POST} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [RouterExplorer] Mapped {/platform/user/verify-otp, POST} route +5ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [RouterExplorer] Mapped {/platform/user/reset-password-otp, POST} route +8ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [RouterExplorer] Mapped {/platform/user/verify-session-otp, POST} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [RouterExplorer] Mapped {/platform/user/resend-session-otp, POST} route +8ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [RouterExplorer] Mapped {/platform/user/refresh, POST} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [RouterExplorer] Mapped {/platform/user/logout, POST} route +11ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [RouterExplorer] Mapped {/platform/user/me, GET} route +3ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [RouterExplorer] Mapped {/platform/user, GET} route +8ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [RouterExplorer] Mapped {/platform/user/:userId, GET} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [RouterExplorer] Mapped {/platform/user/create-user, POST} route +7ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [RouterExplorer] Mapped {/platform/user/:userId, PATCH} route +4ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [RouterExplorer] Mapped {/platform/user/:userId/status, PATCH} route +8ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [RouterExplorer] Mapped {/platform/user/:userId/reset-password, POST} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [RouterExplorer] Mapped {/platform/user/:userId, DELETE} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [RouterExplorer] Mapped {/platform/user/:userId/revoke-sessions, POST} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:34 AM     LOG [RoutesResolver] RolePermissionController {/platform/role_permission}: +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/role_permission/role/create, POST} route +7ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/role_permission/role, GET} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/role_permission/role/:id, GET} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/role_permission/role/:id, PUT} route +8ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/role_permission/role/:id, DELETE} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/role_permission/role/:id/permissions, POST} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/role_permission/role/:id/permissions, DELETE} route +14ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/role_permission/permission/create, POST} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/role_permission/permission, GET} route +4ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/role_permission/permission/:id, GET} route +11ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/role_permission/permission/module/:module, GET} route +6ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/role_permission/permission/:id, PUT} route +14ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/role_permission/permission/:id, DELETE} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/role_permission/user-role/assign, POST} route +5ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/role_permission/user-role/create/:tenantId, POST} route +7ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/role_permission/user-role/:userId, GET} route +2ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/role_permission/user-role/:userId/:roleId, DELETE} route +10ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RoutesResolver] ModuleController {/platform/module}: +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/module, GET} route +3ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/module/:id, GET} route +7ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/module/create, POST} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/module/:id, PATCH} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/module/:id/status, PATCH} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/module/:id, DELETE} route +8ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RoutesResolver] TenantUserController {/tenant}: +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/create-user, POST} route +2ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/login, POST} route +7ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/verify-session-otp, POST} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/resend-session-otp, POST} route +5ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/resolve, POST} route +3ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/refresh, POST} route +3ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/logout, POST} route +4ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/authorization, GET} route +5ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/me, GET} route +3ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/profile, GET} route +5ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/role/seed, POST} route +2ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/role/create, POST} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/role, GET} route +3ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/role/:id, GET} route +5ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/role/:id, PUT} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/role/:id/clone, POST} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/role/:id/users, GET} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/role/:id/permissions, PUT} route +6ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/role-permission/update, POST} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/role/:id, DELETE} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/permission, GET} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/user-override, POST} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/user-override/:userId/:permissionId, DELETE} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/user-override/:userId, GET} route +7ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/user/:userId/permissions, GET} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/user/:userId/permissions, POST} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/user/:userId/permissions, PUT} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/user-role/create, POST} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/user-role/create/:tenantId, POST} route +11ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/user/:userId/roles, GET} route +10ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/user/:userId/role/:roleId, DELETE} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/product-tours, GET} route +2ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/product-tours/:tourId, GET} route +12ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/product-tours/:tourId/start, POST} route +9ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/product-tours/:tourId/progress, PATCH} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/product-tours/:tourId/complete, POST} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/product-tours/:tourId/skip, POST} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/product-tours/:tourId/restart, POST} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/product-tours/reset-all, POST} route +16ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/select-tenant, POST} route +3ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/select-organization, POST} route +5ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/switch-tenant, POST} route +3ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/user-organizations, GET} route +2ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RoutesResolver] TenantDashboardController {/tenant/dashboard}: +7ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/dashboard/general, GET} route +11ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/dashboard/resolver, GET} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/dashboard/employee, GET} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/dashboard/hr, GET} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/dashboard/manager, GET} route +16ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/dashboard/payroll, GET} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/dashboard/recruitment, GET} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/tenant/dashboard/organization, GET} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RoutesResolver] SubscriptionController {/platform/subscription}: +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/subscription/create-plan, POST} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/subscription/plans, GET} route +17ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/subscription/plans/:id, GET} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/subscription/plans/:id, PATCH} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/subscription/plans/:id, DELETE} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/subscription/create-feature, POST} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/subscription/features, GET} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/subscription/features/:id, GET} route +13ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/subscription/features/:id, PATCH} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/subscription/features/:id, DELETE} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/subscription/create-plan-version/:planId, POST} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/subscription/attach-features, POST} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/subscription/create, POST} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/subscription/:tenantId, GET} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/subscription/active/:tenantId, GET} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/subscription/check-limit/:tenantId, GET} route +18ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/subscription/increment/:tenantId, PUT} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/subscription/decrement/:tenantId, PUT} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/subscription/upgrade/:npvid, PUT} route +1ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [RouterExplorer] Mapped {/platform/subscription/downgrade/:npvid, PUT} route +0ms
+[Nest] 1  - 11/30/2026, 8:35:35 AM    WARN [ModuleService] Module initialization deferred: relation "platform_modules" does not exist
+[Nest] 1  - 11/30/2026, 8:35:35 AM     LOG [TenantAuthService] TenantAuthService RBAC engine initialized
+{"level":"ERROR","timestamp":"2026-11-30T08:35:35.521Z","logger":"kafkajs","message":"[Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092","broker":"kafka:9092","clientId":"auth-service","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)"}
+{"level":"ERROR","timestamp":"2026-11-30T08:35:35.527Z","logger":"kafkajs","message":"[BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092","retryCount":0,"retryTime":342}
+{"level":"ERROR","timestamp":"2026-11-30T08:35:35.883Z","logger":"kafkajs","message":"[Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092","broker":"kafka:9092","clientId":"auth-service","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)"}
+{"level":"ERROR","timestamp":"2026-11-30T08:35:35.885Z","logger":"kafkajs","message":"[BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092","retryCount":1,"retryTime":748}
+{"level":"ERROR","timestamp":"2026-11-30T08:35:36.646Z","logger":"kafkajs","message":"[Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092","broker":"kafka:9092","clientId":"auth-service","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)"}
+{"level":"ERROR","timestamp":"2026-11-30T08:35:36.648Z","logger":"kafkajs","message":"[BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092","retryCount":2,"retryTime":1594}
+{"level":"ERROR","timestamp":"2026-11-30T08:35:38.250Z","logger":"kafkajs","message":"[Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092","broker":"kafka:9092","clientId":"auth-service","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)"}
+{"level":"ERROR","timestamp":"2026-11-30T08:35:38.251Z","logger":"kafkajs","message":"[BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092","retryCount":3,"retryTime":3176}
+{"level":"ERROR","timestamp":"2026-11-30T08:35:41.442Z","logger":"kafkajs","message":"[Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092","broker":"kafka:9092","clientId":"auth-service","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)"}
+{"level":"ERROR","timestamp":"2026-11-30T08:35:41.445Z","logger":"kafkajs","message":"[BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092","retryCount":4,"retryTime":6358}
+{"level":"ERROR","timestamp":"2026-11-30T08:35:47.814Z","logger":"kafkajs","message":"[Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092","broker":"kafka:9092","clientId":"auth-service","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)"}
+{"level":"ERROR","timestamp":"2026-11-30T08:35:47.816Z","logger":"kafkajs","message":"[BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092","retryCount":5,"retryTime":15212}
+[Nest] 1  - 11/30/2026, 8:35:47 AM    WARN [EmployeeEventConsumer] Kafka connection deferred: Connection error: connect ECONNREFUSED 172.18.0.5:9092
+[Nest] 1  - 11/30/2026, 8:35:47 AM     LOG [NestApplication] Nest application successfully started +11ms
+[Nest] 1  - 11/30/2026, 8:35:47 AM     LOG [AuthServiceBootstrap] Auth Service is listening on http://0.0.0.0:3003
+[Nest] 1  - 11/30/2026, 8:35:47 AM     LOG [NestMicroservice] Nest microservice successfully started +64ms
+[Nest] 1  - 11/30/2026, 9:03:35 AM     LOG [ConnectionManagerService] Initializing managed tenant connection for DB: postgres
+[Nest] 1  - 11/30/2026, 9:03:35 AM     LOG [ConnectionManagerService] Managed tenant connection established for DB: postgres
+[Nest] 1  - 11/30/2026, 9:03:35 AM   ERROR [TenantUserController] Tenant login error: relation "platform_users" does not exist
+QueryFailedError: relation "platform_users" does not exist
+    at PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:216:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async DataSource.query (/app/node_modules/typeorm/data-source/DataSource.js:353:20)
+    at async TenantAuthService.loginWithDiscovery (/app/dist/modules/tenant/services/tenant/tenant-auth.service.js:2115:31)
+    at async TenantUserController.tenantLogin (/app/dist/modules/tenant/controllers/tenant-user.controller.js:64:28)
+    at async /app/node_modules/@nestjs/core/router/router-execution-context.js:47:62
+    at async /app/node_modules/@nestjs/core/router/router-proxy.js:9:17
+[Nest] 1  - 11/30/2026, 9:03:47 AM   ERROR [TenantUserController] Tenant login error: relation "platform_users" does not exist
+QueryFailedError: relation "platform_users" does not exist
+    at PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:216:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async DataSource.query (/app/node_modules/typeorm/data-source/DataSource.js:353:20)
+    at async TenantAuthService.loginWithDiscovery (/app/dist/modules/tenant/services/tenant/tenant-auth.service.js:2115:31)
+    at async TenantUserController.tenantLogin (/app/dist/modules/tenant/controllers/tenant-user.controller.js:64:28)
+    at async /app/node_modules/@nestjs/core/router/router-execution-context.js:47:62
+    at async /app/node_modules/@nestjs/core/router/router-proxy.js:9:17
+[Nest] 1  - 11/30/2026, 9:04:08 AM   ERROR [TenantUserController] Tenant login error: relation "platform_users" does not exist
+QueryFailedError: relation "platform_users" does not exist
+    at PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:216:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async DataSource.query (/app/node_modules/typeorm/data-source/DataSource.js:353:20)
+    at async TenantAuthService.loginWithDiscovery (/app/dist/modules/tenant/services/tenant/tenant-auth.service.js:2115:31)
+    at async TenantUserController.tenantLogin (/app/dist/modules/tenant/controllers/tenant-user.controller.js:64:28)
+    at async /app/node_modules/@nestjs/core/router/router-execution-context.js:47:62
+    at async /app/node_modules/@nestjs/core/router/router-proxy.js:9:17
+[Nest] 1  - 11/30/2026, 9:25:15 AM   ERROR [TenantUserController] Tenant login error: relation "platform_users" does not exist
+QueryFailedError: relation "platform_users" does not exist
+    at PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:216:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async DataSource.query (/app/node_modules/typeorm/data-source/DataSource.js:353:20)
+    at async TenantAuthService.loginWithDiscovery (/app/dist/modules/tenant/services/tenant/tenant-auth.service.js:2115:31)
+    at async TenantUserController.tenantLogin (/app/dist/modules/tenant/controllers/tenant-user.controller.js:64:28)
+    at async /app/node_modules/@nestjs/core/router/router-execution-context.js:47:62
+    at async /app/node_modules/@nestjs/core/router/router-proxy.js:9:17
+[Nest] 1  - 11/30/2026, 9:25:21 AM   ERROR [TenantUserController] Tenant login error: relation "platform_users" does not exist
+QueryFailedError: relation "platform_users" does not exist
+    at PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:216:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async DataSource.query (/app/node_modules/typeorm/data-source/DataSource.js:353:20)
+    at async TenantAuthService.loginWithDiscovery (/app/dist/modules/tenant/services/tenant/tenant-auth.service.js:2115:31)
+    at async TenantUserController.tenantLogin (/app/dist/modules/tenant/controllers/tenant-user.controller.js:64:28)
+    at async /app/node_modules/@nestjs/core/router/router-execution-context.js:47:62
+    at async /app/node_modules/@nestjs/core/router/router-proxy.js:9:17
+[Nest] 1  - 11/30/2026, 9:26:49 AM   ERROR [ExceptionsHandler] QueryFailedError: relation "users" does not exist
+    at PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:216:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async SelectQueryBuilder.loadRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2220:25)
+    at async SelectQueryBuilder.getRawMany (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:624:29)
+    at async SelectQueryBuilder.executeEntitiesAndRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2007:26)
+    at async SelectQueryBuilder.getRawAndEntities (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:662:29)
+    at async SelectQueryBuilder.getOne (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:689:25)
+    at async AuthService.validateUser (/app/dist/modules/platform/services/users/auth.service.js:383:22)
+    at async AuthService.login (/app/dist/modules/platform/services/users/auth.service.js:400:22)
+    at async AuthController.login (/app/dist/modules/platform/controllers/auth.controller.js:32:24) {
+  query: 'SELECT DISTINCT "distinctAlias"."User_id" AS "ids_User_id" FROM (SELECT "User"."id" AS "User_id", "User"."tenant_id" AS "User_tenant_id", "User"."email" AS "User_email", "User"."phone" AS "User_phone", "User"."password" AS "User_password", "User"."domain" AS "User_domain", "User"."db_name" AS "User_db_name", "User"."status" AS "User_status", "User"."is_active" AS "User_is_active", "User"."is_deleted" AS "User_is_deleted", "User"."created_at" AS "User_created_at", "User"."updated_at" AS "User_updated_at", "User"."role_id" AS "User_role_id", "User__User_role"."id" AS "User__User_role_id", "User__User_role"."name" AS "User__User_role_name", "User__User_role"."description" AS "User__User_role_description", "User__User_role"."is_active" AS "User__User_role_is_active", "User__User_role"."created_at" AS "User__User_role_created_at", "User__User_role"."updated_at" AS "User__User_role_updated_at" FROM "users" "User" LEFT JOIN "roles" "User__User_role" ON "User__User_role"."id"="User"."role_id" WHERE (("User"."email" = $1))) "distinctAlias" ORDER BY "User_id" ASC LIMIT 1',
+  parameters: [
+    'superadmin@hrms.com'
+  ],
+  driverError: error: relation "users" does not exist
+      at /app/node_modules/pg/lib/client.js:694:17
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:181:25)
+      at async SelectQueryBuilder.loadRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2220:25)
+      at async SelectQueryBuilder.getRawMany (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:624:29)
+      at async SelectQueryBuilder.executeEntitiesAndRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2007:26)
+      at async SelectQueryBuilder.getRawAndEntities (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:662:29)
+      at async SelectQueryBuilder.getOne (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:689:25)
+      at async AuthService.validateUser (/app/dist/modules/platform/services/users/auth.service.js:383:22)
+      at async AuthService.login (/app/dist/modules/platform/services/users/auth.service.js:400:22) {
+    length: 105,
+    severity: 'ERROR',
+    code: '42P01',
+    detail: undefined,
+    hint: undefined,
+    position: '907',
+    internalPosition: undefined,
+    internalQuery: undefined,
+    where: undefined,
+    schema: undefined,
+    table: undefined,
+    column: undefined,
+    dataType: undefined,
+    constraint: undefined,
+    file: 'parse_relation.c',
+    line: '1392',
+    routine: 'parserOpenTable'
+  },
+  length: 105,
+  severity: 'ERROR',
+  code: '42P01',
+  detail: undefined,
+  hint: undefined,
+  position: '907',
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'parse_relation.c',
+  line: '1392',
+  routine: 'parserOpenTable'
+}
+[Nest] 1  - 11/30/2026, 9:29:16 AM   ERROR [ExceptionsHandler] QueryFailedError: relation "users" does not exist
+    at PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:216:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async SelectQueryBuilder.loadRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2220:25)
+    at async SelectQueryBuilder.getRawMany (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:624:29)
+    at async SelectQueryBuilder.executeEntitiesAndRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2007:26)
+    at async SelectQueryBuilder.getRawAndEntities (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:662:29)
+    at async SelectQueryBuilder.getOne (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:689:25)
+    at async AuthService.validateUser (/app/dist/modules/platform/services/users/auth.service.js:383:22)
+    at async AuthService.login (/app/dist/modules/platform/services/users/auth.service.js:400:22)
+    at async AuthController.login (/app/dist/modules/platform/controllers/auth.controller.js:32:24) {
+  query: 'SELECT DISTINCT "distinctAlias"."User_id" AS "ids_User_id" FROM (SELECT "User"."id" AS "User_id", "User"."tenant_id" AS "User_tenant_id", "User"."email" AS "User_email", "User"."phone" AS "User_phone", "User"."password" AS "User_password", "User"."domain" AS "User_domain", "User"."db_name" AS "User_db_name", "User"."status" AS "User_status", "User"."is_active" AS "User_is_active", "User"."is_deleted" AS "User_is_deleted", "User"."created_at" AS "User_created_at", "User"."updated_at" AS "User_updated_at", "User"."role_id" AS "User_role_id", "User__User_role"."id" AS "User__User_role_id", "User__User_role"."name" AS "User__User_role_name", "User__User_role"."description" AS "User__User_role_description", "User__User_role"."is_active" AS "User__User_role_is_active", "User__User_role"."created_at" AS "User__User_role_created_at", "User__User_role"."updated_at" AS "User__User_role_updated_at" FROM "users" "User" LEFT JOIN "roles" "User__User_role" ON "User__User_role"."id"="User"."role_id" WHERE (("User"."email" = $1))) "distinctAlias" ORDER BY "User_id" ASC LIMIT 1',
+  parameters: [
+    'superadmin@hrms.com'
+  ],
+  driverError: error: relation "users" does not exist
+      at /app/node_modules/pg/lib/client.js:694:17
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:181:25)
+      at async SelectQueryBuilder.loadRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2220:25)
+      at async SelectQueryBuilder.getRawMany (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:624:29)
+      at async SelectQueryBuilder.executeEntitiesAndRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2007:26)
+      at async SelectQueryBuilder.getRawAndEntities (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:662:29)
+      at async SelectQueryBuilder.getOne (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:689:25)
+      at async AuthService.validateUser (/app/dist/modules/platform/services/users/auth.service.js:383:22)
+      at async AuthService.login (/app/dist/modules/platform/services/users/auth.service.js:400:22) {
+    length: 105,
+    severity: 'ERROR',
+    code: '42P01',
+    detail: undefined,
+    hint: undefined,
+    position: '907',
+    internalPosition: undefined,
+    internalQuery: undefined,
+    where: undefined,
+    schema: undefined,
+    table: undefined,
+    column: undefined,
+    dataType: undefined,
+    constraint: undefined,
+    file: 'parse_relation.c',
+    line: '1392',
+    routine: 'parserOpenTable'
+  },
+  length: 105,
+  severity: 'ERROR',
+  code: '42P01',
+  detail: undefined,
+  hint: undefined,
+  position: '907',
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'parse_relation.c',
+  line: '1392',
+  routine: 'parserOpenTable'
+}
+[Nest] 1  - 11/30/2026, 9:29:35 AM   ERROR [ExceptionsHandler] QueryFailedError: relation "users" does not exist
+    at PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:216:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async SelectQueryBuilder.loadRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2220:25)
+    at async SelectQueryBuilder.getRawMany (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:624:29)
+    at async SelectQueryBuilder.executeEntitiesAndRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2007:26)
+    at async SelectQueryBuilder.getRawAndEntities (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:662:29)
+    at async SelectQueryBuilder.getOne (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:689:25)
+    at async AuthService.validateUser (/app/dist/modules/platform/services/users/auth.service.js:383:22)
+    at async AuthService.login (/app/dist/modules/platform/services/users/auth.service.js:400:22)
+    at async AuthController.login (/app/dist/modules/platform/controllers/auth.controller.js:32:24) {
+  query: 'SELECT DISTINCT "distinctAlias"."User_id" AS "ids_User_id" FROM (SELECT "User"."id" AS "User_id", "User"."tenant_id" AS "User_tenant_id", "User"."email" AS "User_email", "User"."phone" AS "User_phone", "User"."password" AS "User_password", "User"."domain" AS "User_domain", "User"."db_name" AS "User_db_name", "User"."status" AS "User_status", "User"."is_active" AS "User_is_active", "User"."is_deleted" AS "User_is_deleted", "User"."created_at" AS "User_created_at", "User"."updated_at" AS "User_updated_at", "User"."role_id" AS "User_role_id", "User__User_role"."id" AS "User__User_role_id", "User__User_role"."name" AS "User__User_role_name", "User__User_role"."description" AS "User__User_role_description", "User__User_role"."is_active" AS "User__User_role_is_active", "User__User_role"."created_at" AS "User__User_role_created_at", "User__User_role"."updated_at" AS "User__User_role_updated_at" FROM "users" "User" LEFT JOIN "roles" "User__User_role" ON "User__User_role"."id"="User"."role_id" WHERE (("User"."email" = $1))) "distinctAlias" ORDER BY "User_id" ASC LIMIT 1',
+  parameters: [
+    'superadmin@hrms.com'
+  ],
+  driverError: error: relation "users" does not exist
+      at /app/node_modules/pg/lib/client.js:694:17
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:181:25)
+      at async SelectQueryBuilder.loadRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2220:25)
+      at async SelectQueryBuilder.getRawMany (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:624:29)
+      at async SelectQueryBuilder.executeEntitiesAndRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2007:26)
+      at async SelectQueryBuilder.getRawAndEntities (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:662:29)
+      at async SelectQueryBuilder.getOne (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:689:25)
+      at async AuthService.validateUser (/app/dist/modules/platform/services/users/auth.service.js:383:22)
+      at async AuthService.login (/app/dist/modules/platform/services/users/auth.service.js:400:22) {
+    length: 105,
+    severity: 'ERROR',
+    code: '42P01',
+    detail: undefined,
+    hint: undefined,
+    position: '907',
+    internalPosition: undefined,
+    internalQuery: undefined,
+    where: undefined,
+    schema: undefined,
+    table: undefined,
+    column: undefined,
+    dataType: undefined,
+    constraint: undefined,
+    file: 'parse_relation.c',
+    line: '1392',
+    routine: 'parserOpenTable'
+  },
+  length: 105,
+  severity: 'ERROR',
+  code: '42P01',
+  detail: undefined,
+  hint: undefined,
+  position: '907',
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'parse_relation.c',
+  line: '1392',
+  routine: 'parserOpenTable'
+}
+[Nest] 1  - 11/30/2026, 9:30:46 AM   ERROR [ExceptionsHandler] QueryFailedError: relation "users" does not exist
+    at PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:216:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async SelectQueryBuilder.loadRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2220:25)
+    at async SelectQueryBuilder.getRawMany (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:624:29)
+    at async SelectQueryBuilder.executeEntitiesAndRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2007:26)
+    at async SelectQueryBuilder.getRawAndEntities (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:662:29)
+    at async SelectQueryBuilder.getOne (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:689:25)
+    at async AuthService.validateUser (/app/dist/modules/platform/services/users/auth.service.js:383:22)
+    at async AuthService.login (/app/dist/modules/platform/services/users/auth.service.js:400:22)
+    at async AuthController.login (/app/dist/modules/platform/controllers/auth.controller.js:32:24) {
+  query: 'SELECT DISTINCT "distinctAlias"."User_id" AS "ids_User_id" FROM (SELECT "User"."id" AS "User_id", "User"."tenant_id" AS "User_tenant_id", "User"."email" AS "User_email", "User"."phone" AS "User_phone", "User"."password" AS "User_password", "User"."domain" AS "User_domain", "User"."db_name" AS "User_db_name", "User"."status" AS "User_status", "User"."is_active" AS "User_is_active", "User"."is_deleted" AS "User_is_deleted", "User"."created_at" AS "User_created_at", "User"."updated_at" AS "User_updated_at", "User"."role_id" AS "User_role_id", "User__User_role"."id" AS "User__User_role_id", "User__User_role"."name" AS "User__User_role_name", "User__User_role"."description" AS "User__User_role_description", "User__User_role"."is_active" AS "User__User_role_is_active", "User__User_role"."created_at" AS "User__User_role_created_at", "User__User_role"."updated_at" AS "User__User_role_updated_at" FROM "users" "User" LEFT JOIN "roles" "User__User_role" ON "User__User_role"."id"="User"."role_id" WHERE (("User"."email" = $1))) "distinctAlias" ORDER BY "User_id" ASC LIMIT 1',
+  parameters: [
+    'superadmin@hrms.com'
+  ],
+  driverError: error: relation "users" does not exist
+      at /app/node_modules/pg/lib/client.js:694:17
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:181:25)
+      at async SelectQueryBuilder.loadRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2220:25)
+      at async SelectQueryBuilder.getRawMany (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:624:29)
+      at async SelectQueryBuilder.executeEntitiesAndRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2007:26)
+      at async SelectQueryBuilder.getRawAndEntities (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:662:29)
+      at async SelectQueryBuilder.getOne (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:689:25)
+      at async AuthService.validateUser (/app/dist/modules/platform/services/users/auth.service.js:383:22)
+      at async AuthService.login (/app/dist/modules/platform/services/users/auth.service.js:400:22) {
+    length: 105,
+    severity: 'ERROR',
+    code: '42P01',
+    detail: undefined,
+    hint: undefined,
+    position: '907',
+    internalPosition: undefined,
+    internalQuery: undefined,
+    where: undefined,
+    schema: undefined,
+    table: undefined,
+    column: undefined,
+    dataType: undefined,
+    constraint: undefined,
+    file: 'parse_relation.c',
+    line: '1392',
+    routine: 'parserOpenTable'
+  },
+  length: 105,
+  severity: 'ERROR',
+  code: '42P01',
+  detail: undefined,
+  hint: undefined,
+  position: '907',
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'parse_relation.c',
+  line: '1392',
+  routine: 'parserOpenTable'
+}
+[Nest] 1  - 11/30/2026, 9:30:49 AM   ERROR [ExceptionsHandler] QueryFailedError: relation "users" does not exist
+    at PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:216:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async SelectQueryBuilder.loadRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2220:25)
+    at async SelectQueryBuilder.getRawMany (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:624:29)
+    at async SelectQueryBuilder.executeEntitiesAndRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2007:26)
+    at async SelectQueryBuilder.getRawAndEntities (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:662:29)
+    at async SelectQueryBuilder.getOne (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:689:25)
+    at async AuthService.validateUser (/app/dist/modules/platform/services/users/auth.service.js:383:22)
+    at async AuthService.login (/app/dist/modules/platform/services/users/auth.service.js:400:22)
+    at async AuthController.login (/app/dist/modules/platform/controllers/auth.controller.js:32:24) {
+  query: 'SELECT DISTINCT "distinctAlias"."User_id" AS "ids_User_id" FROM (SELECT "User"."id" AS "User_id", "User"."tenant_id" AS "User_tenant_id", "User"."email" AS "User_email", "User"."phone" AS "User_phone", "User"."password" AS "User_password", "User"."domain" AS "User_domain", "User"."db_name" AS "User_db_name", "User"."status" AS "User_status", "User"."is_active" AS "User_is_active", "User"."is_deleted" AS "User_is_deleted", "User"."created_at" AS "User_created_at", "User"."updated_at" AS "User_updated_at", "User"."role_id" AS "User_role_id", "User__User_role"."id" AS "User__User_role_id", "User__User_role"."name" AS "User__User_role_name", "User__User_role"."description" AS "User__User_role_description", "User__User_role"."is_active" AS "User__User_role_is_active", "User__User_role"."created_at" AS "User__User_role_created_at", "User__User_role"."updated_at" AS "User__User_role_updated_at" FROM "users" "User" LEFT JOIN "roles" "User__User_role" ON "User__User_role"."id"="User"."role_id" WHERE (("User"."email" = $1))) "distinctAlias" ORDER BY "User_id" ASC LIMIT 1',
+  parameters: [
+    'superadmin@hrms.com'
+  ],
+  driverError: error: relation "users" does not exist
+      at /app/node_modules/pg/lib/client.js:694:17
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:181:25)
+      at async SelectQueryBuilder.loadRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2220:25)
+      at async SelectQueryBuilder.getRawMany (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:624:29)
+      at async SelectQueryBuilder.executeEntitiesAndRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2007:26)
+      at async SelectQueryBuilder.getRawAndEntities (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:662:29)
+      at async SelectQueryBuilder.getOne (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:689:25)
+      at async AuthService.validateUser (/app/dist/modules/platform/services/users/auth.service.js:383:22)
+      at async AuthService.login (/app/dist/modules/platform/services/users/auth.service.js:400:22) {
+    length: 105,
+    severity: 'ERROR',
+    code: '42P01',
+    detail: undefined,
+    hint: undefined,
+    position: '907',
+    internalPosition: undefined,
+    internalQuery: undefined,
+    where: undefined,
+    schema: undefined,
+    table: undefined,
+    column: undefined,
+    dataType: undefined,
+    constraint: undefined,
+    file: 'parse_relation.c',
+    line: '1392',
+    routine: 'parserOpenTable'
+  },
+  length: 105,
+  severity: 'ERROR',
+  code: '42P01',
+  detail: undefined,
+  hint: undefined,
+  position: '907',
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'parse_relation.c',
+  line: '1392',
+  routine: 'parserOpenTable'
+}
+[Nest] 1  - 11/30/2026, 9:33:27 AM   ERROR [TenantUserController] Tenant login error: relation "platform_users" does not exist
+QueryFailedError: relation "platform_users" does not exist
+    at PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:216:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async DataSource.query (/app/node_modules/typeorm/data-source/DataSource.js:353:20)
+    at async TenantAuthService.loginWithDiscovery (/app/dist/modules/tenant/services/tenant/tenant-auth.service.js:2115:31)
+    at async TenantUserController.tenantLogin (/app/dist/modules/tenant/controllers/tenant-user.controller.js:64:28)
+    at async /app/node_modules/@nestjs/core/router/router-execution-context.js:47:62
+    at async /app/node_modules/@nestjs/core/router/router-proxy.js:9:17
+[Nest] 1  - 11/30/2026, 9:35:52 AM   ERROR [ExceptionsHandler] QueryFailedError: relation "users" does not exist
+    at PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:216:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async SelectQueryBuilder.loadRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2220:25)
+    at async SelectQueryBuilder.getRawMany (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:624:29)
+    at async SelectQueryBuilder.executeEntitiesAndRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2007:26)
+    at async SelectQueryBuilder.getRawAndEntities (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:662:29)
+    at async SelectQueryBuilder.getOne (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:689:25)
+    at async AuthService.validateUser (/app/dist/modules/platform/services/users/auth.service.js:383:22)
+    at async AuthService.login (/app/dist/modules/platform/services/users/auth.service.js:400:22)
+    at async AuthController.login (/app/dist/modules/platform/controllers/auth.controller.js:32:24) {
+  query: 'SELECT DISTINCT "distinctAlias"."User_id" AS "ids_User_id" FROM (SELECT "User"."id" AS "User_id", "User"."tenant_id" AS "User_tenant_id", "User"."email" AS "User_email", "User"."phone" AS "User_phone", "User"."password" AS "User_password", "User"."domain" AS "User_domain", "User"."db_name" AS "User_db_name", "User"."status" AS "User_status", "User"."is_active" AS "User_is_active", "User"."is_deleted" AS "User_is_deleted", "User"."created_at" AS "User_created_at", "User"."updated_at" AS "User_updated_at", "User"."role_id" AS "User_role_id", "User__User_role"."id" AS "User__User_role_id", "User__User_role"."name" AS "User__User_role_name", "User__User_role"."description" AS "User__User_role_description", "User__User_role"."is_active" AS "User__User_role_is_active", "User__User_role"."created_at" AS "User__User_role_created_at", "User__User_role"."updated_at" AS "User__User_role_updated_at" FROM "users" "User" LEFT JOIN "roles" "User__User_role" ON "User__User_role"."id"="User"."role_id" WHERE (("User"."email" = $1))) "distinctAlias" ORDER BY "User_id" ASC LIMIT 1',
+  parameters: [
+    'superadmin@hrms.com'
+  ],
+  driverError: error: relation "users" does not exist
+      at /app/node_modules/pg/lib/client.js:694:17
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:181:25)
+      at async SelectQueryBuilder.loadRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2220:25)
+      at async SelectQueryBuilder.getRawMany (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:624:29)
+      at async SelectQueryBuilder.executeEntitiesAndRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2007:26)
+      at async SelectQueryBuilder.getRawAndEntities (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:662:29)
+      at async SelectQueryBuilder.getOne (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:689:25)
+      at async AuthService.validateUser (/app/dist/modules/platform/services/users/auth.service.js:383:22)
+      at async AuthService.login (/app/dist/modules/platform/services/users/auth.service.js:400:22) {
+    length: 105,
+    severity: 'ERROR',
+    code: '42P01',
+    detail: undefined,
+    hint: undefined,
+    position: '907',
+    internalPosition: undefined,
+    internalQuery: undefined,
+    where: undefined,
+    schema: undefined,
+    table: undefined,
+    column: undefined,
+    dataType: undefined,
+    constraint: undefined,
+    file: 'parse_relation.c',
+    line: '1392',
+    routine: 'parserOpenTable'
+  },
+  length: 105,
+  severity: 'ERROR',
+  code: '42P01',
+  detail: undefined,
+  hint: undefined,
+  position: '907',
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'parse_relation.c',
+  line: '1392',
+  routine: 'parserOpenTable'
+}
+[Nest] 1  - 11/30/2026, 9:37:01 AM   ERROR [ExceptionsHandler] QueryFailedError: relation "users" does not exist
+    at PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:216:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async SelectQueryBuilder.loadRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2220:25)
+    at async SelectQueryBuilder.getRawMany (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:624:29)
+    at async SelectQueryBuilder.executeEntitiesAndRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2007:26)
+    at async SelectQueryBuilder.getRawAndEntities (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:662:29)
+    at async SelectQueryBuilder.getOne (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:689:25)
+    at async AuthService.validateUser (/app/dist/modules/platform/services/users/auth.service.js:383:22)
+    at async AuthService.login (/app/dist/modules/platform/services/users/auth.service.js:400:22)
+    at async AuthController.login (/app/dist/modules/platform/controllers/auth.controller.js:32:24) {
+  query: 'SELECT DISTINCT "distinctAlias"."User_id" AS "ids_User_id" FROM (SELECT "User"."id" AS "User_id", "User"."tenant_id" AS "User_tenant_id", "User"."email" AS "User_email", "User"."phone" AS "User_phone", "User"."password" AS "User_password", "User"."domain" AS "User_domain", "User"."db_name" AS "User_db_name", "User"."status" AS "User_status", "User"."is_active" AS "User_is_active", "User"."is_deleted" AS "User_is_deleted", "User"."created_at" AS "User_created_at", "User"."updated_at" AS "User_updated_at", "User"."role_id" AS "User_role_id", "User__User_role"."id" AS "User__User_role_id", "User__User_role"."name" AS "User__User_role_name", "User__User_role"."description" AS "User__User_role_description", "User__User_role"."is_active" AS "User__User_role_is_active", "User__User_role"."created_at" AS "User__User_role_created_at", "User__User_role"."updated_at" AS "User__User_role_updated_at" FROM "users" "User" LEFT JOIN "roles" "User__User_role" ON "User__User_role"."id"="User"."role_id" WHERE (("User"."email" = $1))) "distinctAlias" ORDER BY "User_id" ASC LIMIT 1',
+  parameters: [
+    'superadmin@hrms.com'
+  ],
+  driverError: error: relation "users" does not exist
+      at /app/node_modules/pg/lib/client.js:694:17
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:181:25)
+      at async SelectQueryBuilder.loadRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2220:25)
+      at async SelectQueryBuilder.getRawMany (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:624:29)
+      at async SelectQueryBuilder.executeEntitiesAndRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2007:26)
+      at async SelectQueryBuilder.getRawAndEntities (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:662:29)
+      at async SelectQueryBuilder.getOne (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:689:25)
+      at async AuthService.validateUser (/app/dist/modules/platform/services/users/auth.service.js:383:22)
+      at async AuthService.login (/app/dist/modules/platform/services/users/auth.service.js:400:22) {
+    length: 105,
+    severity: 'ERROR',
+    code: '42P01',
+    detail: undefined,
+    hint: undefined,
+    position: '907',
+    internalPosition: undefined,
+    internalQuery: undefined,
+    where: undefined,
+    schema: undefined,
+    table: undefined,
+    column: undefined,
+    dataType: undefined,
+    constraint: undefined,
+    file: 'parse_relation.c',
+    line: '1392',
+    routine: 'parserOpenTable'
+  },
+  length: 105,
+  severity: 'ERROR',
+  code: '42P01',
+  detail: undefined,
+  hint: undefined,
+  position: '907',
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'parse_relation.c',
+  line: '1392',
+  routine: 'parserOpenTable'
+}
+[Nest] 1  - 11/30/2026, 9:40:25 AM   ERROR [ExceptionsHandler] QueryFailedError: relation "users" does not exist
+    at PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:216:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async SelectQueryBuilder.loadRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2220:25)
+    at async SelectQueryBuilder.getRawMany (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:624:29)
+    at async SelectQueryBuilder.executeEntitiesAndRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2007:26)
+    at async SelectQueryBuilder.getRawAndEntities (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:662:29)
+    at async SelectQueryBuilder.getOne (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:689:25)
+    at async AuthService.validateUser (/app/dist/modules/platform/services/users/auth.service.js:383:22)
+    at async AuthService.login (/app/dist/modules/platform/services/users/auth.service.js:400:22)
+    at async AuthController.login (/app/dist/modules/platform/controllers/auth.controller.js:32:24) {
+  query: 'SELECT DISTINCT "distinctAlias"."User_id" AS "ids_User_id" FROM (SELECT "User"."id" AS "User_id", "User"."tenant_id" AS "User_tenant_id", "User"."email" AS "User_email", "User"."phone" AS "User_phone", "User"."password" AS "User_password", "User"."domain" AS "User_domain", "User"."db_name" AS "User_db_name", "User"."status" AS "User_status", "User"."is_active" AS "User_is_active", "User"."is_deleted" AS "User_is_deleted", "User"."created_at" AS "User_created_at", "User"."updated_at" AS "User_updated_at", "User"."role_id" AS "User_role_id", "User__User_role"."id" AS "User__User_role_id", "User__User_role"."name" AS "User__User_role_name", "User__User_role"."description" AS "User__User_role_description", "User__User_role"."is_active" AS "User__User_role_is_active", "User__User_role"."created_at" AS "User__User_role_created_at", "User__User_role"."updated_at" AS "User__User_role_updated_at" FROM "users" "User" LEFT JOIN "roles" "User__User_role" ON "User__User_role"."id"="User"."role_id" WHERE (("User"."email" = $1))) "distinctAlias" ORDER BY "User_id" ASC LIMIT 1',
+  parameters: [
+    'superadmin@hrms.com'
+  ],
+  driverError: error: relation "users" does not exist
+      at /app/node_modules/pg/lib/client.js:694:17
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:181:25)
+      at async SelectQueryBuilder.loadRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2220:25)
+      at async SelectQueryBuilder.getRawMany (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:624:29)
+      at async SelectQueryBuilder.executeEntitiesAndRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2007:26)
+      at async SelectQueryBuilder.getRawAndEntities (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:662:29)
+      at async SelectQueryBuilder.getOne (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:689:25)
+      at async AuthService.validateUser (/app/dist/modules/platform/services/users/auth.service.js:383:22)
+      at async AuthService.login (/app/dist/modules/platform/services/users/auth.service.js:400:22) {
+    length: 105,
+    severity: 'ERROR',
+    code: '42P01',
+    detail: undefined,
+    hint: undefined,
+    position: '907',
+    internalPosition: undefined,
+    internalQuery: undefined,
+    where: undefined,
+    schema: undefined,
+    table: undefined,
+    column: undefined,
+    dataType: undefined,
+    constraint: undefined,
+    file: 'parse_relation.c',
+    line: '1392',
+    routine: 'parserOpenTable'
+  },
+  length: 105,
+  severity: 'ERROR',
+  code: '42P01',
+  detail: undefined,
+  hint: undefined,
+  position: '907',
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'parse_relation.c',
+  line: '1392',
+  routine: 'parserOpenTable'
+}
