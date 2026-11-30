@@ -1,0 +1,100 @@
+retryCount: 5,
+  retryTime: 10858,
+  [cause]: KafkaJSConnectionError: Connection error: connect ECONNREFUSED 172.18.0.5:9092
+      at Socket.onError (/app/node_modules/kafkajs/src/network/connection.js:210:23)
+      at Socket.emit (node:events:519:28)
+      at emitErrorNT (node:internal/streams/destroy:170:8)
+      at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+      at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+    retriable: true,
+    helpUrl: undefined,
+    broker: 'kafka:9092',
+    code: 'ECONNREFUSED',
+    [cause]: undefined
+  }
+}
+
+Node.js v22.23.5
+[Nest] 1  - 11/30/2026, 8:35:54 AM     LOG [NestFactory] Starting Nest application...
+[Nest] 1  - 11/30/2026, 8:35:54 AM     LOG [InstanceLoader] HttpModule dependencies initialized +60ms
+[Nest] 1  - 11/30/2026, 8:35:54 AM     LOG [InstanceLoader] AppModule dependencies initialized +2ms
+[Nest] 1  - 11/30/2026, 8:35:54 AM     LOG [InstanceLoader] ProxyModule dependencies initialized +2ms
+[Nest] 1  - 11/30/2026, 8:35:54 AM     LOG [InstanceLoader] EmployeeProfileModule dependencies initialized +0ms
+[Nest] 1  - 11/30/2026, 8:35:55 AM    WARN [ServerKafka] WARN [undefined] KafkaJS v2.0.0 switched default partitioner. To retain the same partitioning behavior as in previous versions, create the producer with the option "createPartitioner: Partitioners.LegacyPartitioner". See the migration guide at https://kafka.js.org/docs/migration-guide-v2.0.0#producer-new-default-partitioner for details. Silence this warning by setting the environment variable "KAFKAJS_NO_PARTITIONER_WARNING=1" {"timestamp":"2026-11-30T08:35:55.150Z","logger":"kafkajs"}
+[Nest] 1  - 11/30/2026, 8:35:55 AM   ERROR [ServerKafka] ERROR [Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092 {"timestamp":"2026-11-30T08:35:55.215Z","logger":"kafkajs","broker":"kafka:9092","clientId":"api-gateway-server","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1638:16)"}
+[Nest] 1  - 11/30/2026, 8:35:55 AM   ERROR [ServerKafka] ERROR [BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092 {"timestamp":"2026-11-30T08:35:55.221Z","logger":"kafkajs","retryCount":0,"retryTime":290}
+[Nest] 1  - 11/30/2026, 8:35:55 AM   ERROR [ServerKafka] ERROR [Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092 {"timestamp":"2026-11-30T08:35:55.516Z","logger":"kafkajs","broker":"kafka:9092","clientId":"api-gateway-server","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1638:16)"}
+[Nest] 1  - 11/30/2026, 8:35:55 AM   ERROR [ServerKafka] ERROR [BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092 {"timestamp":"2026-11-30T08:35:55.517Z","logger":"kafkajs","retryCount":1,"retryTime":610}
+[Nest] 1  - 11/30/2026, 8:35:56 AM   ERROR [ServerKafka] ERROR [Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092 {"timestamp":"2026-11-30T08:35:56.133Z","logger":"kafkajs","broker":"kafka:9092","clientId":"api-gateway-server","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1638:16)"}
+[Nest] 1  - 11/30/2026, 8:35:56 AM   ERROR [ServerKafka] ERROR [BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092 {"timestamp":"2026-11-30T08:35:56.134Z","logger":"kafkajs","retryCount":2,"retryTime":1070}
+[Nest] 1  - 11/30/2026, 8:35:57 AM   ERROR [ServerKafka] ERROR [Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092 {"timestamp":"2026-11-30T08:35:57.209Z","logger":"kafkajs","broker":"kafka:9092","clientId":"api-gateway-server","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1638:16)"}
+[Nest] 1  - 11/30/2026, 8:35:57 AM   ERROR [ServerKafka] ERROR [BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092 {"timestamp":"2026-11-30T08:35:57.210Z","logger":"kafkajs","retryCount":3,"retryTime":2394}
+[Nest] 1  - 11/30/2026, 8:35:59 AM   ERROR [ServerKafka] ERROR [Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092 {"timestamp":"2026-11-30T08:35:59.609Z","logger":"kafkajs","broker":"kafka:9092","clientId":"api-gateway-server","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1638:16)"}
+[Nest] 1  - 11/30/2026, 8:35:59 AM   ERROR [ServerKafka] ERROR [BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092 {"timestamp":"2026-11-30T08:35:59.613Z","logger":"kafkajs","retryCount":4,"retryTime":4656}
+[Nest] 1  - 11/30/2026, 8:36:04 AM   ERROR [ServerKafka] ERROR [Connection] Connection error: connect ECONNREFUSED 172.18.0.5:9092 {"timestamp":"2026-11-30T08:36:04.280Z","logger":"kafkajs","broker":"kafka:9092","clientId":"api-gateway-server","stack":"Error: connect ECONNREFUSED 172.18.0.5:9092\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1638:16)"}
+[Nest] 1  - 11/30/2026, 8:36:04 AM   ERROR [ServerKafka] ERROR [BrokerPool] Failed to connect to seed broker, trying another broker from the list: Connection error: connect ECONNREFUSED 172.18.0.5:9092 {"timestamp":"2026-11-30T08:36:04.282Z","logger":"kafkajs","retryCount":5,"retryTime":9506}
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+KafkaJSNonRetriableError
+  Caused by: KafkaJSConnectionError: Connection error: connect ECONNREFUSED 172.18.0.5:9092
+    at Socket.onError (/app/node_modules/kafkajs/src/network/connection.js:210:23)
+    ... 3 lines matching cause stack trace ...
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  name: 'KafkaJSNumberOfRetriesExceeded',
+  retriable: false,
+  helpUrl: undefined,
+  retryCount: 5,
+  retryTime: 9506,
+  [cause]: KafkaJSConnectionError: Connection error: connect ECONNREFUSED 172.18.0.5:9092
+      at Socket.onError (/app/node_modules/kafkajs/src/network/connection.js:210:23)
+      at Socket.emit (node:events:519:28)
+      at emitErrorNT (node:internal/streams/destroy:170:8)
+      at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+      at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+    retriable: true,
+    helpUrl: undefined,
+    broker: 'kafka:9092',
+    code: 'ECONNREFUSED',
+    [cause]: undefined
+  }
+}
+
+Node.js v22.23.5
+[Nest] 1  - 11/30/2026, 8:36:08 AM     LOG [NestFactory] Starting Nest application...
+[Nest] 1  - 11/30/2026, 8:36:08 AM     LOG [InstanceLoader] HttpModule dependencies initialized +56ms
+[Nest] 1  - 11/30/2026, 8:36:08 AM     LOG [InstanceLoader] AppModule dependencies initialized +1ms
+[Nest] 1  - 11/30/2026, 8:36:08 AM     LOG [InstanceLoader] ProxyModule dependencies initialized +3ms
+[Nest] 1  - 11/30/2026, 8:36:08 AM     LOG [InstanceLoader] EmployeeProfileModule dependencies initialized +0ms
+[Nest] 1  - 11/30/2026, 8:36:09 AM    WARN [ServerKafka] WARN [undefined] KafkaJS v2.0.0 switched default partitioner. To retain the same partitioning behavior as in previous versions, create the producer with the option "createPartitioner: Partitioners.LegacyPartitioner". See the migration guide at https://kafka.js.org/docs/migration-guide-v2.0.0#producer-new-default-partitioner for details. Silence this warning by setting the environment variable "KAFKAJS_NO_PARTITIONER_WARNING=1" {"timestamp":"2026-11-30T08:36:09.182Z","logger":"kafkajs"}
+[Nest] 1  - 11/30/2026, 8:36:09 AM     LOG [ServerKafka] INFO [Consumer] Starting {"timestamp":"2026-11-30T08:36:09.916Z","logger":"kafkajs","groupId":"gateway-consumer-server"}
+[Nest] 1  - 11/30/2026, 8:36:10 AM   ERROR [ServerKafka] ERROR [Connection] Response GroupCoordinator(key: 10, version: 2) {"timestamp":"2026-11-30T08:36:10.519Z","logger":"kafkajs","broker":"kafka:9092","clientId":"api-gateway-server","error":"The group coordinator is not available","correlationId":2,"size":55}
+[Nest] 1  - 11/30/2026, 8:36:10 AM   ERROR [ServerKafka] ERROR [Connection] Response GroupCoordinator(key: 10, version: 2) {"timestamp":"2026-11-30T08:36:10.829Z","logger":"kafkajs","broker":"kafka:9092","clientId":"api-gateway-server","error":"The group coordinator is not available","correlationId":3,"size":55}
+[Nest] 1  - 11/30/2026, 8:36:11 AM   ERROR [ServerKafka] ERROR [Connection] Response GroupCoordinator(key: 10, version: 2) {"timestamp":"2026-11-30T08:36:11.674Z","logger":"kafkajs","broker":"kafka:9092","clientId":"api-gateway-server","error":"The group coordinator is not available","correlationId":4,"size":55}
+[Nest] 1  - 11/30/2026, 8:36:12 AM   ERROR [ServerKafka] ERROR [Connection] Response GroupCoordinator(key: 10, version: 2) {"timestamp":"2026-11-30T08:36:12.848Z","logger":"kafkajs","broker":"kafka:9092","clientId":"api-gateway-server","error":"The group coordinator is not available","correlationId":5,"size":55}
+[Nest] 1  - 11/30/2026, 8:36:15 AM   ERROR [ServerKafka] ERROR [Connection] Response GroupCoordinator(key: 10, version: 2) {"timestamp":"2026-11-30T08:36:15.164Z","logger":"kafkajs","broker":"kafka:9092","clientId":"api-gateway-server","error":"The group coordinator is not available","correlationId":6,"size":55}
+[Nest] 1  - 11/30/2026, 8:36:22 AM     LOG [ServerKafka] INFO [ConsumerGroup] Consumer has joined the group {"timestamp":"2026-11-30T08:36:22.425Z","logger":"kafkajs","groupId":"gateway-consumer-server","memberId":"api-gateway-server-4b1a00a0-6bb8-4c8a-84c0-57886bc0ed77","leaderId":"api-gateway-server-4b1a00a0-6bb8-4c8a-84c0-57886bc0ed77","isLeader":true,"memberAssignment":{},"groupProtocol":"RoundRobinAssigner","duration":12421}
+[Nest] 1  - 11/30/2026, 8:36:22 AM     LOG [NestMicroservice] Nest microservice successfully started +11ms
+[Nest] 1  - 11/30/2026, 8:36:22 AM     LOG [RoutesResolver] AppController {/}: +35ms
+[Nest] 1  - 11/30/2026, 8:36:22 AM     LOG [RouterExplorer] Mapped {/, GET} route +27ms
+[Nest] 1  - 11/30/2026, 8:36:22 AM     LOG [RoutesResolver] EmployeeProfileController {/api/bff/employee-profile}: +1ms
+[Nest] 1  - 11/30/2026, 8:36:22 AM     LOG [RouterExplorer] Mapped {/api/bff/employee-profile/:employeeId, GET} route +6ms
+[Nest] 1  - 11/30/2026, 8:36:22 AM     LOG [RoutesResolver] ProxyController {/}: +0ms
+[Nest] 1  - 11/30/2026, 8:36:22 AM     LOG [RouterExplorer] Mapped {/*, ALL} route +7ms
+[Nest] 1  - 11/30/2026, 8:36:22 AM     LOG [NestApplication] Nest application successfully started +19ms
+Gateway running on http://0.0.0.0:3000
+[Nest] 1  - 11/30/2026, 9:03:35 AM     LOG [ProxyController] Forwarding request with Tenant Header: ddsju4zpwn1tw -> /api/auth/tenant/login
+[Nest] 1  - 11/30/2026, 9:03:47 AM     LOG [ProxyController] Forwarding request with Tenant Header: ddsju4zpwn1tw -> /api/auth/tenant/login
+[Nest] 1  - 11/30/2026, 9:04:08 AM     LOG [ProxyController] Forwarding request with Tenant Header: ddsju4zpwn1tw -> /api/auth/tenant/login
+[Nest] 1  - 11/30/2026, 9:25:15 AM     LOG [ProxyController] Forwarding request with Tenant Header: ddsju4zpwn1tw -> /api/auth/tenant/login
+[Nest] 1  - 11/30/2026, 9:25:21 AM     LOG [ProxyController] Forwarding request with Tenant Header: ddsju4zpwn1tw -> /api/auth/tenant/login
+[Nest] 1  - 11/30/2026, 9:26:49 AM     LOG [ProxyController] Forwarding request with Tenant Header: d29yp4g6np1dgw -> /api/auth/platform/user/login
+[Nest] 1  - 11/30/2026, 9:29:16 AM     LOG [ProxyController] Forwarding request with Tenant Header: d29yp4g6np1dgw -> /api/auth/platform/user/login
+[Nest] 1  - 11/30/2026, 9:29:35 AM     LOG [ProxyController] Forwarding request with Tenant Header: d29yp4g6np1dgw -> /api/auth/platform/user/login
+[Nest] 1  - 11/30/2026, 9:30:46 AM     LOG [ProxyController] Forwarding request with Tenant Header: d29yp4g6np1dgw -> /api/auth/platform/user/login
+[Nest] 1  - 11/30/2026, 9:30:49 AM     LOG [ProxyController] Forwarding request with Tenant Header: d29yp4g6np1dgw -> /api/auth/platform/user/login
+[Nest] 1  - 11/30/2026, 9:33:27 AM     LOG [ProxyController] Forwarding request with Tenant Header: ddsju4zpwn1tw -> /api/auth/tenant/login
+[Nest] 1  - 11/30/2026, 9:35:52 AM     LOG [ProxyController] Forwarding request with Tenant Header: d29yp4g6np1dgw -> /api/auth/platform/user/login
+[Nest] 1  - 11/30/2026, 9:37:01 AM     LOG [ProxyController] Forwarding request with Tenant Header: d29yp4g6np1dgw -> /api/auth/platform/user/login
+[Nest] 1  - 11/30/2026, 9:40:25 AM     LOG [ProxyController] Forwarding request with Tenant Header: d29yp4g6np1dgw -> /api/auth/platform/user/login
