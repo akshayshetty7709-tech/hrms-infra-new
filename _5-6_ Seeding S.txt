@@ -1,0 +1,64 @@
+[5/6] Seeding Subscription Plans & Versions...
+query: SELECT "Plans"."id" AS "Plans_id", "Plans"."code" AS "Plans_code", "Plans"."name" AS "Plans_name", "Plans"."description" AS "Plans_description", "Plans"."price" AS "Plans_price", "Plans"."currency" AS "Plans_currency", "Plans"."is_active" AS "Plans_is_active", "Plans"."is_deleted" AS "Plans_is_deleted", "Plans"."created_at" AS "Plans_created_at", "Plans"."updated_at" AS "Plans_updated_at" FROM "subscription_plans" "Plans" WHERE (("Plans"."code" = $1)) LIMIT 1 -- PARAMETERS: ["FREE_TRIAL"]
+query: START TRANSACTION
+query: INSERT INTO "subscription_plans"("id", "code", "name", "description", "price", "currency", "is_active", "is_deleted", "created_at", "updated_at") VALUES (DEFAULT, $1, $2, $3, $4, $5, $6, $7, DEFAULT, DEFAULT) RETURNING "id", "price", "currency", "is_active", "is_deleted", "created_at", "updated_at" -- PARAMETERS: ["FREE_TRIAL","14-Day Free Evaluation","Free trial plan for small teams to evaluate core HR and attendance features",0,"USD",1,0]
+query: COMMIT
+query: SELECT DISTINCT "distinctAlias"."PlanVersions_id" AS "ids_PlanVersions_id" FROM (SELECT "PlanVersions"."id" AS "PlanVersions_id", "PlanVersions"."version" AS "PlanVersions_version", "PlanVersions"."price" AS "PlanVersions_price", "PlanVersions"."billing_cycle" AS "PlanVersions_billing_cycle", "PlanVersions"."effective_from" AS "PlanVersions_effective_from", "PlanVersions"."effective_to" AS "PlanVersions_effective_to", "PlanVersions"."is_active" AS "PlanVersions_is_active", "PlanVersions"."created_at" AS "PlanVersions_created_at", "PlanVersions"."updated_at" AS "PlanVersions_updated_at", "PlanVersions"."plan_id" AS "PlanVersions_plan_id" FROM "plan_versions" "PlanVersions" LEFT JOIN "subscription_plans" "PlanVersions__PlanVersions_plan" ON "PlanVersions__PlanVersions_plan"."id"="PlanVersions"."plan_id" WHERE (((("PlanVersions__PlanVersions_plan"."id" = $1))) AND ("PlanVersions"."version" = $2) AND ("PlanVersions"."billing_cycle" = $3))) "distinctAlias" ORDER BY "PlanVersions_id" ASC LIMIT 1 -- PARAMETERS: ["06630f9d-b6be-4a7c-be8f-bbf4886e2c72",1,"MONTHLY"]
+query failed: SELECT DISTINCT "distinctAlias"."PlanVersions_id" AS "ids_PlanVersions_id" FROM (SELECT "PlanVersions"."id" AS "PlanVersions_id", "PlanVersions"."version" AS "PlanVersions_version", "PlanVersions"."price" AS "PlanVersions_price", "PlanVersions"."billing_cycle" AS "PlanVersions_billing_cycle", "PlanVersions"."effective_from" AS "PlanVersions_effective_from", "PlanVersions"."effective_to" AS "PlanVersions_effective_to", "PlanVersions"."is_active" AS "PlanVersions_is_active", "PlanVersions"."created_at" AS "PlanVersions_created_at", "PlanVersions"."updated_at" AS "PlanVersions_updated_at", "PlanVersions"."plan_id" AS "PlanVersions_plan_id" FROM "plan_versions" "PlanVersions" LEFT JOIN "subscription_plans" "PlanVersions__PlanVersions_plan" ON "PlanVersions__PlanVersions_plan"."id"="PlanVersions"."plan_id" WHERE (((("PlanVersions__PlanVersions_plan"."id" = $1))) AND ("PlanVersions"."version" = $2) AND ("PlanVersions"."billing_cycle" = $3))) "distinctAlias" ORDER BY "PlanVersions_id" ASC LIMIT 1 -- PARAMETERS: ["06630f9d-b6be-4a7c-be8f-bbf4886e2c72",1,"MONTHLY"]
+error: error: column PlanVersions.plan_id does not exist
+Seeding failed with error: QueryFailedError: column PlanVersions.plan_id does not exist
+    at PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:216:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async SelectQueryBuilder.loadRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2220:25)
+    at async SelectQueryBuilder.getRawMany (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:624:29)
+    at async SelectQueryBuilder.executeEntitiesAndRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2007:26)
+    at async SelectQueryBuilder.getRawAndEntities (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:662:29)
+    at async SelectQueryBuilder.getOne (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:689:25)
+    at async runSeed (/app/dist/database/seeds/seed.js:275:35) {
+  query: 'SELECT DISTINCT "distinctAlias"."PlanVersions_id" AS "ids_PlanVersions_id" FROM (SELECT "PlanVersions"."id" AS "PlanVersions_id", "PlanVersions"."version" AS "PlanVersions_version", "PlanVersions"."price" AS "PlanVersions_price", "PlanVersions"."billing_cycle" AS "PlanVersions_billing_cycle", "PlanVersions"."effective_from" AS "PlanVersions_effective_from", "PlanVersions"."effective_to" AS "PlanVersions_effective_to", "PlanVersions"."is_active" AS "PlanVersions_is_active", "PlanVersions"."created_at" AS "PlanVersions_created_at", "PlanVersions"."updated_at" AS "PlanVersions_updated_at", "PlanVersions"."plan_id" AS "PlanVersions_plan_id" FROM "plan_versions" "PlanVersions" LEFT JOIN "subscription_plans" "PlanVersions__PlanVersions_plan" ON "PlanVersions__PlanVersions_plan"."id"="PlanVersions"."plan_id" WHERE (((("PlanVersions__PlanVersions_plan"."id" = $1))) AND ("PlanVersions"."version" = $2) AND ("PlanVersions"."billing_cycle" = $3))) "distinctAlias" ORDER BY "PlanVersions_id" ASC LIMIT 1',
+  parameters: [ '06630f9d-b6be-4a7c-be8f-bbf4886e2c72', 1, 'MONTHLY' ],
+  driverError: error: column PlanVersions.plan_id does not exist
+      at /app/node_modules/pg/lib/client.js:694:17
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async PostgresQueryRunner.query (/app/node_modules/typeorm/driver/postgres/PostgresQueryRunner.js:181:25)
+      at async SelectQueryBuilder.loadRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2220:25)
+      at async SelectQueryBuilder.getRawMany (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:624:29)
+      at async SelectQueryBuilder.executeEntitiesAndRawResults (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:2007:26)
+      at async SelectQueryBuilder.getRawAndEntities (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:662:29)
+      at async SelectQueryBuilder.getOne (/app/node_modules/typeorm/query-builder/SelectQueryBuilder.js:689:25)
+      at async runSeed (/app/dist/database/seeds/seed.js:275:35) {
+    length: 185,
+    severity: 'ERROR',
+    code: '42703',
+    detail: undefined,
+    hint: 'Perhaps you meant to reference the column "PlanVersions.planId".',
+    position: '789',
+    internalPosition: undefined,
+    internalQuery: undefined,
+    where: undefined,
+    schema: undefined,
+    table: undefined,
+    column: undefined,
+    dataType: undefined,
+    constraint: undefined,
+    file: 'parse_relation.c',
+    line: '3665',
+    routine: 'errorMissingColumn'
+  },
+  length: 185,
+  severity: 'ERROR',
+  code: '42703',
+  detail: undefined,
+  hint: 'Perhaps you meant to reference the column "PlanVersions.planId".',
+  position: '789',
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'parse_relation.c',
+  line: '3665',
+  routine: 'errorMissingColumn'
