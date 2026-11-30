@@ -1,0 +1,650 @@
+rror: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:48:40 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (7)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:48:43 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (8)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:48:46 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (9)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:48:46 AM   ERROR [ExceptionHandler] Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:48:48 AM     LOG [NestFactory] Starting Nest application...
+{"level":"WARN","timestamp":"2026-11-30T09:48:48.571Z","logger":"kafkajs","message":"KafkaJS v2.0.0 switched default partitioner. To retain the same partitioning behavior as in previous versions, create the producer with the option \"createPartitioner: Partitioners.LegacyPartitioner\". See the migration guide at https://kafka.js.org/docs/migration-guide-v2.0.0#producer-new-default-partitioner for details. Silence this warning by setting the environment variable \"KAFKAJS_NO_PARTITIONER_WARNING=1\""}
+{"level":"WARN","timestamp":"2026-11-30T09:48:48.572Z","logger":"kafkajs","message":"[Producer] Limiting retries for the idempotent producer may invalidate EoS guarantees"}
+[Nest] 1  - 11/30/2026, 9:48:48 AM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +85ms
+[Nest] 1  - 11/30/2026, 9:48:48 AM     LOG [InstanceLoader] ConfigHostModule dependencies initialized +1ms
+[Nest] 1  - 11/30/2026, 9:48:48 AM     LOG [InstanceLoader] AppModule dependencies initialized +0ms
+[Nest] 1  - 11/30/2026, 9:48:48 AM     LOG [InstanceLoader] ConfigModule dependencies initialized +0ms
+[Nest] 1  - 11/30/2026, 9:48:48 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (1)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:48:51 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (2)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:48:54 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (3)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:48:57 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (4)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:49:00 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (5)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:49:03 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (6)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:49:06 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (7)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:49:09 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (8)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:49:12 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (9)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:49:12 AM   ERROR [ExceptionHandler] Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:49:14 AM     LOG [NestFactory] Starting Nest application...
+{"level":"WARN","timestamp":"2026-11-30T09:49:14.652Z","logger":"kafkajs","message":"KafkaJS v2.0.0 switched default partitioner. To retain the same partitioning behavior as in previous versions, create the producer with the option \"createPartitioner: Partitioners.LegacyPartitioner\". See the migration guide at https://kafka.js.org/docs/migration-guide-v2.0.0#producer-new-default-partitioner for details. Silence this warning by setting the environment variable \"KAFKAJS_NO_PARTITIONER_WARNING=1\""}
+{"level":"WARN","timestamp":"2026-11-30T09:49:14.654Z","logger":"kafkajs","message":"[Producer] Limiting retries for the idempotent producer may invalidate EoS guarantees"}
+[Nest] 1  - 11/30/2026, 9:49:14 AM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +107ms
+[Nest] 1  - 11/30/2026, 9:49:14 AM     LOG [InstanceLoader] ConfigHostModule dependencies initialized +1ms
+[Nest] 1  - 11/30/2026, 9:49:14 AM     LOG [InstanceLoader] AppModule dependencies initialized +1ms
+[Nest] 1  - 11/30/2026, 9:49:14 AM     LOG [InstanceLoader] ConfigModule dependencies initialized +0ms
+[Nest] 1  - 11/30/2026, 9:49:14 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (1)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:49:17 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (2)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:49:20 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (3)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:49:23 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (4)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:49:26 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (5)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:49:29 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (6)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:49:32 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (7)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:49:35 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (8)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:49:38 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (9)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:49:38 AM   ERROR [ExceptionHandler] Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:49:41 AM     LOG [NestFactory] Starting Nest application...
+{"level":"WARN","timestamp":"2026-11-30T09:49:41.214Z","logger":"kafkajs","message":"KafkaJS v2.0.0 switched default partitioner. To retain the same partitioning behavior as in previous versions, create the producer with the option \"createPartitioner: Partitioners.LegacyPartitioner\". See the migration guide at https://kafka.js.org/docs/migration-guide-v2.0.0#producer-new-default-partitioner for details. Silence this warning by setting the environment variable \"KAFKAJS_NO_PARTITIONER_WARNING=1\""}
+{"level":"WARN","timestamp":"2026-11-30T09:49:41.215Z","logger":"kafkajs","message":"[Producer] Limiting retries for the idempotent producer may invalidate EoS guarantees"}
+[Nest] 1  - 11/30/2026, 9:49:41 AM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +95ms
+[Nest] 1  - 11/30/2026, 9:49:41 AM     LOG [InstanceLoader] ConfigHostModule dependencies initialized +0ms
+[Nest] 1  - 11/30/2026, 9:49:41 AM     LOG [InstanceLoader] AppModule dependencies initialized +1ms
+[Nest] 1  - 11/30/2026, 9:49:41 AM     LOG [InstanceLoader] ConfigModule dependencies initialized +0ms
+[Nest] 1  - 11/30/2026, 9:49:41 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (1)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:49:44 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (2)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:49:47 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (3)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:49:50 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (4)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:49:53 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (5)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:49:56 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (6)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:49:59 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (7)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:50:02 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (8)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:50:05 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (9)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:50:05 AM   ERROR [ExceptionHandler] Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:50:07 AM     LOG [NestFactory] Starting Nest application...
+{"level":"WARN","timestamp":"2026-11-30T09:50:07.247Z","logger":"kafkajs","message":"KafkaJS v2.0.0 switched default partitioner. To retain the same partitioning behavior as in previous versions, create the producer with the option \"createPartitioner: Partitioners.LegacyPartitioner\". See the migration guide at https://kafka.js.org/docs/migration-guide-v2.0.0#producer-new-default-partitioner for details. Silence this warning by setting the environment variable \"KAFKAJS_NO_PARTITIONER_WARNING=1\""}
+{"level":"WARN","timestamp":"2026-11-30T09:50:07.249Z","logger":"kafkajs","message":"[Producer] Limiting retries for the idempotent producer may invalidate EoS guarantees"}
+[Nest] 1  - 11/30/2026, 9:50:07 AM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +89ms
+[Nest] 1  - 11/30/2026, 9:50:07 AM     LOG [InstanceLoader] ConfigHostModule dependencies initialized +0ms
+[Nest] 1  - 11/30/2026, 9:50:07 AM     LOG [InstanceLoader] AppModule dependencies initialized +1ms
+[Nest] 1  - 11/30/2026, 9:50:07 AM     LOG [InstanceLoader] ConfigModule dependencies initialized +0ms
+[Nest] 1  - 11/30/2026, 9:50:07 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (1)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:50:10 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (2)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:50:13 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (3)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:50:16 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (4)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:50:19 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (5)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:50:22 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (6)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:50:25 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (7)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:50:28 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (8)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:50:31 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (9)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:50:31 AM   ERROR [ExceptionHandler] Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:50:33 AM     LOG [NestFactory] Starting Nest application...
+{"level":"WARN","timestamp":"2026-11-30T09:50:33.472Z","logger":"kafkajs","message":"KafkaJS v2.0.0 switched default partitioner. To retain the same partitioning behavior as in previous versions, create the producer with the option \"createPartitioner: Partitioners.LegacyPartitioner\". See the migration guide at https://kafka.js.org/docs/migration-guide-v2.0.0#producer-new-default-partitioner for details. Silence this warning by setting the environment variable \"KAFKAJS_NO_PARTITIONER_WARNING=1\""}
+{"level":"WARN","timestamp":"2026-11-30T09:50:33.474Z","logger":"kafkajs","message":"[Producer] Limiting retries for the idempotent producer may invalidate EoS guarantees"}
+[Nest] 1  - 11/30/2026, 9:50:33 AM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +93ms
+[Nest] 1  - 11/30/2026, 9:50:33 AM     LOG [InstanceLoader] ConfigHostModule dependencies initialized +0ms
+[Nest] 1  - 11/30/2026, 9:50:33 AM     LOG [InstanceLoader] AppModule dependencies initialized +0ms
+[Nest] 1  - 11/30/2026, 9:50:33 AM     LOG [InstanceLoader] ConfigModule dependencies initialized +0ms
+[Nest] 1  - 11/30/2026, 9:50:33 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (1)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:50:36 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (2)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:50:39 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (3)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:50:42 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (4)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:50:45 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (5)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:50:48 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (6)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:50:51 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (7)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:50:54 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (8)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:50:57 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (9)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:50:57 AM   ERROR [ExceptionHandler] Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:51:00 AM     LOG [NestFactory] Starting Nest application...
+{"level":"WARN","timestamp":"2026-11-30T09:51:00.184Z","logger":"kafkajs","message":"KafkaJS v2.0.0 switched default partitioner. To retain the same partitioning behavior as in previous versions, create the producer with the option \"createPartitioner: Partitioners.LegacyPartitioner\". See the migration guide at https://kafka.js.org/docs/migration-guide-v2.0.0#producer-new-default-partitioner for details. Silence this warning by setting the environment variable \"KAFKAJS_NO_PARTITIONER_WARNING=1\""}
+{"level":"WARN","timestamp":"2026-11-30T09:51:00.189Z","logger":"kafkajs","message":"[Producer] Limiting retries for the idempotent producer may invalidate EoS guarantees"}
+[Nest] 1  - 11/30/2026, 9:51:00 AM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +322ms
+[Nest] 1  - 11/30/2026, 9:51:00 AM     LOG [InstanceLoader] ConfigHostModule dependencies initialized +1ms
+[Nest] 1  - 11/30/2026, 9:51:00 AM     LOG [InstanceLoader] AppModule dependencies initialized +1ms
+[Nest] 1  - 11/30/2026, 9:51:00 AM     LOG [InstanceLoader] ConfigModule dependencies initialized +0ms
+[Nest] 1  - 11/30/2026, 9:51:00 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (1)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:51:03 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (2)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:51:06 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (3)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:51:09 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (4)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:51:12 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (5)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:51:15 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (6)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:51:18 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (7)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:51:21 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (8)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:51:24 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (9)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:51:24 AM   ERROR [ExceptionHandler] Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:51:26 AM     LOG [NestFactory] Starting Nest application...
+{"level":"WARN","timestamp":"2026-11-30T09:51:26.116Z","logger":"kafkajs","message":"KafkaJS v2.0.0 switched default partitioner. To retain the same partitioning behavior as in previous versions, create the producer with the option \"createPartitioner: Partitioners.LegacyPartitioner\". See the migration guide at https://kafka.js.org/docs/migration-guide-v2.0.0#producer-new-default-partitioner for details. Silence this warning by setting the environment variable \"KAFKAJS_NO_PARTITIONER_WARNING=1\""}
+{"level":"WARN","timestamp":"2026-11-30T09:51:26.118Z","logger":"kafkajs","message":"[Producer] Limiting retries for the idempotent producer may invalidate EoS guarantees"}
+[Nest] 1  - 11/30/2026, 9:51:26 AM     LOG [InstanceLoader] TypeOrmModule dependencies initialized +101ms
+[Nest] 1  - 11/30/2026, 9:51:26 AM     LOG [InstanceLoader] ConfigHostModule dependencies initialized +2ms
+[Nest] 1  - 11/30/2026, 9:51:26 AM     LOG [InstanceLoader] AppModule dependencies initialized +0ms
+[Nest] 1  - 11/30/2026, 9:51:26 AM     LOG [InstanceLoader] ConfigModule dependencies initialized +1ms
+[Nest] 1  - 11/30/2026, 9:51:26 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (1)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:51:29 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (2)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[Nest] 1  - 11/30/2026, 9:51:32 AM   ERROR [TypeOrmModule] Unable to connect to the database. Retrying (3)...
+Error: The server does not support SSL connections
+    at Socket.<anonymous> (/app/node_modules/pg/lib/connection.js:75:37)
+    at Object.onceWrapper (node:events:634:26)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
